@@ -1,10 +1,14 @@
 import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 
-// `base` is the URL path the site is served from.
-// '/' for the live domain (www.vinayakrelocation.in).
-// For a sub-folder build (e.g. XAMPP), run:  npm run build -- --base=/vinayakrelocation/dist/
+const repositoryName = (process.env.GITHUB_REPOSITORY || '').split('/')[1] || '';
+const isUserSite = repositoryName.toLowerCase().endsWith('.github.io');
+const base =
+  process.env.GITHUB_ACTIONS === 'true' && repositoryName && !isUserSite
+    ? `/${repositoryName}/`
+    : '/';
+
 export default defineConfig({
   plugins: [react()],
-  base: '/',
+  base,
 });

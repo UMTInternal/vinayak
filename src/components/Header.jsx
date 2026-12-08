@@ -21,7 +21,7 @@ export function TopBar() {
         <span><Icon name="clock" /> {company.hours}</span>
         <span className="topbar__right">
           <a href={`mailto:${company.email}`}><Icon name="mail" /> {company.email}</a>
-          <a href={company.phones[1].href}><Icon name="phone" /> {company.phones[1].label}</a>
+          <a href={company.phones[0].href}><Icon name="phone" /> {company.phones[0].label}</a>
         </span>
       </div>
     </div>
@@ -54,7 +54,7 @@ export default function Header() {
     <header className={`header${scrolled ? ' is-scrolled' : ''}`}>
       <div className="wrap header__inner">
         <Link to="/" className="brand" aria-label="Vinayak Relocation home">
-          <img src={img('logo.png')} alt="Vinayak Relocation Packers & Movers" width="720" height="409" />
+          <img src={img('my-original-logo.png')} alt="Vinayak Relocation Packers & Movers" width="1644" height="957" />
         </Link>
 
         <nav className={`nav${open ? ' is-open' : ''}`} id="nav" aria-label="Main">

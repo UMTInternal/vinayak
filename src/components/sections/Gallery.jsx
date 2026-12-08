@@ -36,7 +36,7 @@ export default function Gallery({ items, variant = 'cert' }) {
         {items.map((it) => (
           <button
             key={it.src}
-            className={`gallery__item reveal${it.portrait ? ' gallery__item--portrait' : ''}`}
+            className={`gallery__item reveal${it.portrait ? ' gallery__item--portrait' : ''}${it.contain ? ' gallery__item--contain' : ''}`}
             onClick={() => setActive(it)}
           >
             <img src={img(it.src)} alt={it.caption} loading="lazy" />

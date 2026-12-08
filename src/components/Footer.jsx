@@ -9,7 +9,7 @@ export default function Footer() {
       <footer className="footer">
         <div className="wrap footer__grid">
           <div className="footer__brand">
-            <span className="footer__logo"><img src={img('logo.png')} alt="Vinayak Relocation" loading="lazy" /></span>
+            <span className="footer__logo"><img src={img('my-original-logo.png')} alt="Vinayak Relocation" loading="lazy" /></span>
             <p>{company.tagline}</p>
             <div className="footer__social">
               <a href={waLink} target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><Icon name="whatsapp" /></a>
@@ -36,7 +36,7 @@ export default function Footer() {
             <h4>Contact</h4>
             {company.phones.map((p) => <a key={p.href} href={p.href}>{p.label}</a>)}
             <a href={`mailto:${company.email}`}>{company.email}</a>
-            <span>{company.address}</span>
+            <a href={company.mapLink} target="_blank" rel="noopener noreferrer">{company.address}</a>
             <span>{company.hours}</span>
           </div>
         </div>

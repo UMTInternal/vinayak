@@ -1,7 +1,7 @@
 import Seo from '../components/Seo';
 import { PageHero, SectionHead, CtaBand } from '../components/sections/Common';
 import Gallery from '../components/sections/Gallery';
-import { recognition, projectPhotos } from '../data/site';
+import { companyPhotos, recognition, projectPhotos } from '../data/site';
 
 export default function GalleryPage() {
   return (
@@ -27,6 +27,12 @@ export default function GalleryPage() {
         <div className="wrap">
           <SectionHead eyebrow="Recognition" title="Awards & certificates" />
           <Gallery items={recognition} variant="photos" />
+        </div>
+      </section>
+      <section className="section">
+        <div className="wrap">
+          <SectionHead eyebrow="Company & team" title="Inside Vinayak Relocation" />
+          <Gallery items={companyPhotos} variant="photos" />
         </div>
       </section>
       <CtaBand />

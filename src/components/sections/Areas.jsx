@@ -15,15 +15,15 @@ export default function Areas({ title = 'Every corner of Indore, and beyond', sh
         <div className="areas__copy reveal">
           <span className="eyebrow">Where we work</span>
           <h2>{title}</h2>
-          <p>Headquartered in Rau, we cover all of Indore and the surrounding industrial belt, with interstate moves to every major Indian city.</p>
+          <p>Headquartered in Rau, we cover all of Indore and the surrounding industrial belt, including moves from Indore to Bhopal and other major Indian cities.</p>
           <div className="areas__search">
             <Icon name="search" />
             <input
               type="search"
               value={q}
               onChange={(e) => setQ(e.target.value)}
-              placeholder="Search your locality"
-              aria-label="Search your locality"
+              placeholder="Search your area or destination"
+              aria-label="Search your area or destination"
             />
           </div>
           <p className="areas__result" aria-live="polite">

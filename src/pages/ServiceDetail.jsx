@@ -57,7 +57,7 @@ export default function ServiceDetail() {
             <div className="aside-card aside-card--dark reveal">
               <span className="svc__ic"><Icon name={s.icon} /></span>
               <h3>Get a free quote for {s.title.toLowerCase()}</h3>
-              <p>Free survey and written quotation. Reply within 30 minutes during business hours.</p>
+              <p>Free survey and written quotation. Our team is available 24/7.</p>
               <a href="#contact" className="btn btn--primary btn--block">Request a quote <Icon name="arrow" /></a>
               <a href={company.phones[0].href} className="btn btn--outline-light btn--block"><Icon name="phone" /> {company.phones[0].label}</a>
               <a href={waLink} target="_blank" rel="noopener noreferrer" className="btn btn--wa btn--block"><Icon name="whatsapp" /> WhatsApp us</a>

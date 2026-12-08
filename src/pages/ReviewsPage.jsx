@@ -1,8 +1,6 @@
 import Seo from '../components/Seo';
-import Icon from '../components/Icon';
 import { PageHero, CtaBand } from '../components/sections/Common';
 import Reviews from '../components/sections/Reviews';
-import { company } from '../data/site';
 
 export default function ReviewsPage() {
   return (
@@ -21,15 +19,6 @@ export default function ReviewsPage() {
       <section className="section section--tint">
         <div className="wrap">
           <Reviews />
-          <div className="google-cta reveal">
-            <div>
-              <h3>Moved with us recently?</h3>
-              <p>Your review helps other families choose with confidence. Read more reviews or leave yours on Google.</p>
-            </div>
-            <a className="btn btn--dark" href={company.googleReviews} target="_blank" rel="noopener noreferrer">
-              Reviews on Google <Icon name="arrow" />
-            </a>
-          </div>
         </div>
       </section>
       <CtaBand />

@@ -57,7 +57,7 @@ export function Ticker() {
   );
 }
 
-export function CtaBand({ title = 'Ready to move? Get your free quote today.', text = 'Free survey, written quotation and a reply within 30 minutes during business hours.' }) {
+export function CtaBand({ title = 'Ready to move? Get your free quote today.', text = 'Free survey and written quotation. Our team is available 24/7.' }) {
   return (
     <section className="cta-band">
       <div className="wrap cta-band__inner reveal">

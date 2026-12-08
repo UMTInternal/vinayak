@@ -17,11 +17,11 @@ export function ContactInfo() {
       </li>
       <li>
         <span className="cinfo__ic"><Icon name="pin" /></span>
-        <div><small>Office</small>{company.address}</div>
+        <div><small>Office</small><a href={company.mapLink} target="_blank" rel="noopener noreferrer">{company.address}</a></div>
       </li>
       <li>
         <span className="cinfo__ic"><Icon name="clock" /></span>
-        <div><small>Hours</small>Monday to Sunday, 9:00 AM to 9:00 PM</div>
+        <div><small>Hours</small>{company.hours}</div>
       </li>
     </ul>
   );
@@ -43,7 +43,7 @@ export default function ContactBlock({ defaultService = '', title = 'Tell us abo
         <div className="contact__info reveal">
           <span className="eyebrow eyebrow--dark">Get a free quote</span>
           <h2>{title}</h2>
-          <p>Share a few details and we'll reply within 30 minutes during business hours with a survey slot and estimate.</p>
+          <p>Our team is available 24/7. Share a few details and we’ll help arrange a survey and estimate.</p>
           <ContactInfo />
         </div>
         <QuoteForm defaultService={defaultService} />

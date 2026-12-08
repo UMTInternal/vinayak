@@ -8,16 +8,16 @@ export const company = {
   group: 'VRPM Group',
   tagline: 'Your trusted partner for stress-free relocation in Indore and across India.',
   phones: [
-    { label: '+91 96690 05525', href: 'tel:+919669005525' },
-    { label: '+91 95223 28559', href: 'tel:+919522328559' },
+    { label: '+91 94799 43007', href: 'tel:+919479943007' },
   ],
-  whatsapp: '919669005525',
+  whatsapp: '919479943007',
   email: 'vinayakrelocation85@gmail.com',
   address: '25, Block-C, Brij Vihar, Rau, Indore, Madhya Pradesh 453331',
   shortAddress: 'Rau, Indore, MP 453331',
-  hours: 'Mon to Sun, 9:00 AM to 9:00 PM',
+  hours: 'Open 24 hours, 7 days a week',
   years: '12+',
-  mapEmbed: 'https://www.google.com/maps?q=Brij+Vihar,+Rau,+Indore,+Madhya+Pradesh+453331&output=embed',
+  mapEmbed: 'https://www.google.com/maps?q=Vinayak+Relocation,+25+Block-C,+Brij+Vihar,+Rau,+Indore,+Madhya+Pradesh+453331&output=embed',
+  mapLink: 'https://www.google.com/maps/search/?api=1&query=Vinayak+Relocation,+25+Block-C,+Brij+Vihar,+Rau,+Indore,+Madhya+Pradesh+453331',
   googleReviews: 'https://www.google.com/maps/search/?api=1&query=Vinayak+Relocation+Packers+and+Movers+Indore',
 };
 
@@ -161,7 +161,7 @@ export const promises = [
 
 export const areas = [
   'Vijay Nagar', 'Palasia', 'Saket Nagar', 'Bhawarkua', 'Anoop Nagar', 'Mahalaxmi Nagar', 'Banganga',
-  'Chandan Nagar', 'Tejaji Nagar', 'Nipania', 'Super Corridor', 'Sudama Nagar', 'AB Road', 'Bypass Road',
+  'Chandan Nagar', 'Tejaji Nagar', 'Nipania', 'Super Corridor', 'Sudama Nagar', 'AB Road', 'Bypass Road', 'Bhopal',
   'Dewas Road', 'Ujjain Road', 'Khandwa Road', 'Pithampur', 'Mhow',
 ];
 
@@ -170,15 +170,31 @@ export const recognition = [
   { src: 'cert-aipmf.jpg', caption: 'Associate Member, All India Packers & Movers Federation (2026)', label: 'AIPMF member 2026' },
   { src: 'cert-logisticmart.jpg', caption: 'Certificate of Appreciation from LogisticMart (2025)', label: 'LogisticMart 2025', portrait: true },
   { src: 'brand-banner.jpg', caption: 'Vinayak Relocation Packers & Movers', label: 'Our brand' },
+  { src: 'WhatsApp Image 2026-12-07 at 1.44.43 PM.jpeg', caption: 'Vinayak Relocation awards and trophies', label: 'Awards & trophies' },
+  { src: 'WhatsApp Image 2026-12-07 at 1.51.19 PM (2).jpeg', caption: 'Flipkart certificate of participation, 2024–2025', label: 'Flipkart certificate 2024–25' },
+  { src: 'WhatsApp Image 2026-12-07 at 1.51.20 PM (2).jpeg', caption: 'Member certificate from Bharat Truck and Transport Welfare Association', label: 'Transport association member', portrait: true },
+  { src: 'WhatsApp Image 2026-12-07 at 1.51.21 PM (1).jpeg', caption: 'Certificate presented to Vinayak Relocation Packers and Movers', label: 'Certificate of recognition' },
+  { src: 'WhatsApp Image 2026-12-07 at 1.51.21 PM (2).jpeg', caption: 'Akhil Bharatiya Transport Association membership card', label: 'Transport association ID' },
+  { src: 'WhatsApp Image 2026-12-07 at 1.51.21 PM (3).jpeg', caption: 'ISO 9001:2015 certificate', label: 'ISO 9001:2015 certificate', portrait: true },
+  { src: 'WhatsApp Image 2026-12-07 at 1.51.21 PM.jpeg', caption: 'Certificate of achievement from Global Industries', label: 'Global Industries certificate', portrait: true },
 ];
 
 export const projectPhotos = [
-  { src: 'household.jpg', caption: 'Final handover checklist with a family after a home move', label: 'Home handover' },
-  { src: 'office.jpg', caption: 'Our crew packing appliances and electronics', label: 'Packing day' },
-  { src: 'warehouse.jpg', caption: 'Loading labelled cartons for a household shift', label: 'Loading' },
-  { src: 'industrial.jpg', caption: 'Vinayak Relocation branded truck', label: 'Our fleet' },
-  { src: 'cargo.jpg', caption: 'Logistics and cargo movement', label: 'Cargo' },
-  { src: 'vehicle.jpg', caption: 'Bikes wrapped and ready for transport', label: 'Bike transport' },
+  { src: 'WhatsApp Image 2026-12-07 at 1.46.06 PM (1).jpeg', caption: 'Motorcycle protected with wrapping before transport', label: 'Bike packing' },
+  { src: 'WhatsApp Image 2026-12-07 at 1.46.06 PM (2).jpeg', caption: 'Wrapped motorcycle prepared for transport', label: 'Ready for transport', portrait: true },
+  { src: 'WhatsApp Image 2026-12-07 at 1.51.18 PM (1).jpeg', caption: 'Two-wheelers secured with protective wrapping', label: 'Protected two-wheelers' },
+  { src: 'WhatsApp Image 2026-12-07 at 1.51.18 PM (2).jpeg', caption: 'Motorcycle wrapped for a move', label: 'Motorcycle move', portrait: true },
+  { src: 'WhatsApp Image 2026-12-07 at 1.51.20 PM (3).jpeg', caption: 'Family and moving team together at home', label: 'Home move' },
+];
+
+export const companyPhotos = [
+  { src: 'WhatsApp Image 2026-12-07 at 1.44.26 PM.jpeg', caption: 'Vinayak Relocation company and service information', label: 'Company profile' },
+  { src: 'WhatsApp Image 2026-12-07 at 1.45.36 PM (1).jpeg', caption: 'Vinayak Relocation household moving services', label: 'Moving services' },
+  { src: 'WhatsApp Image 2026-12-07 at 1.45.36 PM (2).jpeg', caption: 'Vinayak Relocation office signage', label: 'Office signage' },
+  { src: 'WhatsApp Image 2026-12-07 at 1.45.36 PM.jpeg', caption: 'Vinayak Relocation routes and service information', label: 'Service routes' },
+  { src: 'WhatsApp Image 2026-12-07 at 1.46.06 PM.jpeg', caption: 'Vinayak Relocation team meeting', label: 'Team' },
+  { src: 'WhatsApp Image 2026-12-07 at 1.51.19 PM (3).jpeg', caption: 'Vinayak Relocation representative at an industry event', label: 'Industry event', portrait: true },
+  { src: 'WhatsApp Image 2026-12-07 at 1.51.20 PM.jpeg', caption: 'Vinayak Relocation team profile', label: 'Team profile', portrait: true, contain: true },
 ];
 
 export const reviews = [

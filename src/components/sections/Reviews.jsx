@@ -11,13 +11,15 @@ export function Stars() {
   );
 }
 
-export default function Reviews() {
+export default function Reviews({ limit }) {
+  const visibleReviews = limit ? reviews.slice(0, limit) : reviews;
+
   return (
     <div className="reviews">
-      {reviews.map((r, i) => (
-        <figure className={`review reveal${i === 1 ? ' review--accent' : ''}`} key={r.name}>
-          <Stars />
-          <blockquote>“{r.text}”</blockquote>
+      {visibleReviews.map((r) => (
+        <figure className="review reveal" key={r.name}>
+          <div className="review__rating"><Stars /><span>5.0</span></div>
+          <blockquote>{r.text}</blockquote>
           <figcaption>
             <span className="avatar">{initials(r.name)}</span>
             <span><strong>{r.name}</strong><small>{r.meta}</small></span>

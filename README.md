@@ -47,6 +47,13 @@ npm run build -- --base=/vinayakrelocation/dist/
 Then open `http://localhost/vinayakrelocation/dist/`.
 (Rebuild with plain `npm run build` before uploading to the live domain.)
 
+## Deploy on GitHub Pages
+
+Push this project to a GitHub repository. The included workflow configures Pages and deploys on pushes to `main` or `master`.
+
+- A repository named `<username>.github.io` publishes at `https://<username>.github.io/`.
+- Any other repository publishes at `https://<username>.github.io/<repository>/`.
+
 ## Project structure
 
 ```

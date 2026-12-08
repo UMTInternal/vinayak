@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import Seo from '../components/Seo';
 import Icon from '../components/Icon';
@@ -13,6 +13,100 @@ import Faq from '../components/sections/Faq';
 import ContactBlock from '../components/sections/ContactBlock';
 import { company, services, recognition, faqs, img } from '../data/site';
 import { openWhatsApp } from '../lib/whatsapp';
+
+function MoveTypeSelect({ value, onChange }) {
+  const [open, setOpen] = useState(false);
+  const selectedIndex = Math.max(services.findIndex((service) => service.title === value), 0);
+  const [activeIndex, setActiveIndex] = useState(selectedIndex);
+  const rootRef = useRef(null);
+
+  useEffect(() => {
+    const closeOnOutsideClick = (event) => {
+      if (!rootRef.current?.contains(event.target)) setOpen(false);
+    };
+    document.addEventListener('pointerdown', closeOnOutsideClick);
+    return () => document.removeEventListener('pointerdown', closeOnOutsideClick);
+  }, []);
+
+  const selectOption = (index) => {
+    onChange(services[index].title);
+    setActiveIndex(index);
+    setOpen(false);
+  };
+
+  const onKeyDown = (event) => {
+    if (!open) {
+      if (['ArrowDown', 'ArrowUp', 'Enter', ' '].includes(event.key)) {
+        event.preventDefault();
+        setActiveIndex(selectedIndex);
+        setOpen(true);
+      }
+      return;
+    }
+
+    if (event.key === 'ArrowDown' || event.key === 'ArrowUp') {
+      event.preventDefault();
+      const direction = event.key === 'ArrowDown' ? 1 : -1;
+      setActiveIndex((index) => (index + direction + services.length) % services.length);
+    } else if (event.key === 'Home') {
+      event.preventDefault();
+      setActiveIndex(0);
+    } else if (event.key === 'End') {
+      event.preventDefault();
+      setActiveIndex(services.length - 1);
+    } else if (event.key === 'Enter' || event.key === ' ') {
+      event.preventDefault();
+      selectOption(activeIndex);
+    } else if (event.key === 'Escape' || event.key === 'Tab') {
+      setOpen(false);
+    }
+  };
+
+  return (
+    <div className={`qq-field qq-select${open ? ' is-open' : ''}`} ref={rootRef}>
+      <span id="home-move-type-label">Move type</span>
+      <button
+        type="button"
+        className="qq-select__trigger"
+        role="combobox"
+        aria-labelledby="home-move-type-label home-move-type-value"
+        aria-haspopup="listbox"
+        aria-expanded={open}
+        aria-controls={open ? 'home-move-type-listbox' : undefined}
+        aria-activedescendant={open ? `home-move-type-option-${activeIndex}` : undefined}
+        onClick={() => {
+          setActiveIndex(selectedIndex);
+          setOpen((isOpen) => !isOpen);
+        }}
+        onKeyDown={onKeyDown}
+      >
+        <span id="home-move-type-value">{value}</span>
+        <Icon name="chevron" />
+      </button>
+      {open && (
+        <div className="qq-select__menu" id="home-move-type-listbox" role="listbox" aria-labelledby="home-move-type-label">
+          {services.map((service, index) => (
+            <div
+              key={service.slug}
+              id={`home-move-type-option-${index}`}
+              className="qq-select__option"
+              role="option"
+              aria-selected={selectedIndex === index}
+              data-active={activeIndex === index}
+              onPointerMove={() => setActiveIndex(index)}
+              onClick={() => selectOption(index)}
+            >
+              <span className="qq-select__icon"><Icon name={service.icon} /></span>
+              <span className="qq-select__copy">
+                <strong>{service.title}</strong>
+              </span>
+            </div>
+          ))}
+        </div>
+      )}
+    </div>
+  );
+}
 
 function QuickQuote() {
   const [v, setV] = useState({ from: '', to: '', type: services[0].title });
@@ -38,15 +132,10 @@ function QuickQuote() {
           <span>Moving to</span>
           <input value={v.to} onChange={set('to')} placeholder="e.g. Bangalore" required />
         </label>
-        <label className="qq-field">
-          <span>Move type</span>
-          <select value={v.type} onChange={set('type')}>
-            {services.map((s) => <option key={s.slug}>{s.title}</option>)}
-          </select>
-        </label>
+        <MoveTypeSelect value={v.type} onChange={(type) => setV((s) => ({ ...s, type }))} />
         <button className="btn btn--primary qq-btn" type="submit">Get quote <Icon name="arrow" /></button>
       </form>
-      <p className="hero__note"><Icon name="whatsapp" /> Sends your request on WhatsApp. We reply within 30 minutes during business hours.</p>
+      <p className="hero__note"><Icon name="whatsapp" /> Sends your request on WhatsApp. Our team is available 24/7.</p>
     </>
   );
 }
@@ -55,7 +144,7 @@ export default function Home() {
   return (
     <>
       <Seo
-        description="Vinayak Relocation Packers and Movers (VRPM Group): 12+ years of insured, GPS-tracked household shifting, office relocation, vehicle transport, warehousing and industrial moving from Rau, Indore to all of India."
+        description="Vinayak Relocation Packers and Movers (VRPM Group): 12+ years of insured, GPS-tracked household shifting, office relocation, vehicle transport, warehousing and industrial moving. Packers and movers from Indore to Bhopal and across India."
         path="/"
       />
 
@@ -66,7 +155,7 @@ export default function Home() {
             <span className="eyebrow eyebrow--dark"><span className="dot" /> {company.group} · Rau, Indore · Since {company.years} years</span>
             <h1>Your move, packed with care and delivered <em>on time.</em></h1>
             <p className="lead">
-              Household shifting, office relocation, vehicle transport and storage from Indore to anywhere in India.
+              Household shifting, office relocation, vehicle transport and storage from Indore to Bhopal and anywhere in India.
               Insured, GPS-tracked, and handled by our own verified team.
             </p>
             <QuickQuote />
@@ -125,7 +214,7 @@ export default function Home() {
           <SectionHead eyebrow="Reviews" title="What our clients say">
             <Link to="/reviews" className="btn btn--ghost">All reviews <Icon name="arrow" /></Link>
           </SectionHead>
-          <Reviews />
+          <Reviews limit={3} />
         </div>
       </section>
 

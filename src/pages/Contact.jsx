@@ -16,13 +16,13 @@ export default function Contact() {
     <>
       <Seo
         title="Contact & Free Quote"
-        description="Get a free moving quote from Vinayak Relocation. Call +91 96690 05525, WhatsApp us, or visit our office in Rau, Indore."
+        description="Get a free moving quote from Vinayak Relocation. Call or WhatsApp +91 94799 43007, or visit our office in Rau, Indore."
         path="/contact"
       />
       <PageHero
         eyebrow="Contact"
         title="Get your free moving quote"
-        text="Call, WhatsApp or fill in the form. We reply within 30 minutes during business hours."
+        text="Call, WhatsApp or fill in the form. Our team is available 24/7."
         crumbs={[{ label: 'Contact' }]}
       />
       <section className="section section--tight">

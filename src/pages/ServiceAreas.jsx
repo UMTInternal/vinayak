@@ -3,25 +3,26 @@ import Icon from '../components/Icon';
 import { PageHero, SectionHead, CtaBand } from '../components/sections/Common';
 import Areas from '../components/sections/Areas';
 import { MapEmbed } from '../components/sections/ContactBlock';
+import { company } from '../data/site';
 
 const regions = [
   { icon: 'pin', title: 'Local Indore moves', text: 'Every locality from Rau and Bhawarkua to Vijay Nagar, Nipania and the Super Corridor.' },
   { icon: 'factory', title: 'Industrial belt', text: 'Pithampur, Mhow, Dewas Road and the industrial areas around Indore.' },
-  { icon: 'truck', title: 'Interstate & Pan-India', text: 'Door-to-door moves from Indore to Bangalore, Mumbai, Delhi, Pune, Hyderabad and every major city.' },
+  { icon: 'truck', title: 'Bhopal, interstate & Pan-India', text: 'Door-to-door moves from Indore to Bhopal, Bangalore, Mumbai, Delhi, Pune, Hyderabad and other major cities.' },
 ];
 
 export default function ServiceAreas() {
   return (
     <>
       <Seo
-        title="Service Areas"
-        description="Packers and movers in Rau, Vijay Nagar, Palasia, Bhawarkua, Nipania, Pithampur, Mhow and all of Indore, plus Pan-India relocation."
+        title="Packers and Movers to Bhopal from Indore"
+        description="Looking for packers and movers to Bhopal from Indore? Vinayak Relocation offers household, office and vehicle shifting from Indore to Bhopal and across India."
         path="/service-areas"
       />
       <PageHero
         eyebrow="Service areas"
-        title="Localities we serve in Indore and beyond"
-        text="Headquartered in Rau, Indore, we move homes and businesses across the city, the industrial belt and all of India."
+        title="Packers and Movers to Bhopal from Indore"
+        text="Based in Rau, Indore, we handle local moves across Indore and offer door-to-door packers and movers services to Bhopal and destinations across India."
         crumbs={[{ label: 'Service areas' }]}
       />
       <section className="section">
@@ -41,7 +42,7 @@ export default function ServiceAreas() {
       <Areas title="Find your locality" showCta={false} />
       <section className="section">
         <div className="wrap">
-          <SectionHead eyebrow="Headquarters" title="Visit our office in Rau" text="25, Block-C, Brij Vihar, Rau, Indore, Madhya Pradesh 453331" />
+          <SectionHead eyebrow="Headquarters" title="Visit our office in Rau" text={company.address} />
           <MapEmbed />
         </div>
       </section>
