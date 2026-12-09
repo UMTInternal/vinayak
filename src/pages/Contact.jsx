@@ -6,7 +6,7 @@ import { company } from '../data/site';
 import { waLink } from '../lib/whatsapp';
 
 const quick = [
-  { icon: 'phone', title: 'Call us', text: company.phones[0].label, href: company.phones[0].href },
+  { icon: 'phone', title: 'Call us', text: company.phones.map((phone) => phone.label).join(' · '), href: company.phones[0].href },
   { icon: 'whatsapp', title: 'WhatsApp', text: 'Chat with our team', href: waLink, external: true },
   { icon: 'mail', title: 'Email', text: company.email, href: `mailto:${company.email}` },
 ];

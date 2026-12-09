@@ -8,8 +8,8 @@ import Process from '../components/sections/Process';
 import WhyUs from '../components/sections/WhyUs';
 import Areas from '../components/sections/Areas';
 import Gallery from '../components/sections/Gallery';
-import Reviews from '../components/sections/Reviews';
 import Faq from '../components/sections/Faq';
+import Reviews from '../components/sections/Reviews';
 import ContactBlock from '../components/sections/ContactBlock';
 import { company, services, recognition, faqs, img } from '../data/site';
 import { openWhatsApp } from '../lib/whatsapp';
@@ -212,8 +212,19 @@ export default function Home() {
       <section className="section section--tint">
         <div className="wrap">
           <SectionHead eyebrow="Reviews" title="What our clients say">
-            <Link to="/reviews" className="btn btn--ghost">All reviews <Icon name="arrow" /></Link>
+            <div>
+              <Link to="/reviews" className="btn btn--ghost">All reviews <Icon name="arrow" /></Link>
+              {' '}
+              <a href={company.googleReviews} className="btn btn--primary" target="_blank" rel="noopener noreferrer">
+                <Icon name="star" /> Google Reviews
+              </a>
+            </div>
           </SectionHead>
+          <div className="google-rating-summary reveal" aria-label="Google rating 4.9 out of 5 from 303 reviews">
+            <strong>4.9</strong>
+            <Icon name="star" />
+            <span>Google rating · 303 reviews</span>
+          </div>
           <Reviews limit={3} />
         </div>
       </section>

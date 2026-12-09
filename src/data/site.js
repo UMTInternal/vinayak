@@ -9,6 +9,8 @@ export const company = {
   tagline: 'Your trusted partner for stress-free relocation in Indore and across India.',
   phones: [
     { label: '+91 94799 43007', href: 'tel:+919479943007' },
+    { label: '+91 96690 05525', href: 'tel:+919669005525' },
+    { label: '+91 95223 28559', href: 'tel:+919522328559' },
   ],
   whatsapp: '919479943007',
   email: 'vinayakrelocation85@gmail.com',
@@ -18,7 +20,7 @@ export const company = {
   years: '12+',
   mapEmbed: 'https://www.google.com/maps?q=Vinayak+Relocation,+25+Block-C,+Brij+Vihar,+Rau,+Indore,+Madhya+Pradesh+453331&output=embed',
   mapLink: 'https://www.google.com/maps/search/?api=1&query=Vinayak+Relocation,+25+Block-C,+Brij+Vihar,+Rau,+Indore,+Madhya+Pradesh+453331',
-  googleReviews: 'https://www.google.com/maps/search/?api=1&query=Vinayak+Relocation+Packers+and+Movers+Indore',
+  googleReviews: 'https://www.google.com/maps?cid=14023852938170083893',
 };
 
 export const services = [
@@ -199,19 +201,34 @@ export const companyPhotos = [
 
 export const reviews = [
   {
-    name: 'Rajesh Sharma',
-    meta: 'Household shifting · Rau',
-    text: 'They packed our entire 3BHK in Rau. Not a single scratch on my expensive wooden furniture. The team was polite, punctual and extremely careful.',
+    name: 'Nitesh Karma',
+    meta: 'Google review · 2 months ago',
+    rating: 5,
+    text: 'I would like to express my sincere appreciation for the excellent service provided during the relocation of materials from Surat to Indore. The entire process was handled with professionalism, efficiency, and care. Timely delivery, safe handling, and clear communication throughout the process made the experience seamless and stress-free.',
   },
   {
-    name: 'Priya Patel',
-    meta: 'Corporate relocation · Vijay Nagar',
-    text: 'Our Vijay Nagar office moved over a weekend without disrupting our Monday business operations. Professional from start to finish.',
+    name: 'Rahul Rao',
+    meta: 'Local Guide · Google review · 6 months ago',
+    rating: 5,
+    text: 'I recently shifted my household items locally with Vinayak Relocation - Packers and Movers, and the entire experience was excellent. The team was very professional, punctual, and handled all the packing and moving work with great care. Every item was packed properly, and the shifting process was smooth and hassle-free.',
   },
   {
-    name: 'Amit Verma',
-    meta: 'Vehicle transport · Indore → Bangalore',
-    text: 'Moved my SUV from Indore to Bangalore. It arrived safely and exactly on the promised date. Great tracking and transparent pricing.',
+    name: 'Amitabha Das',
+    meta: 'Google review · 1 month ago',
+    rating: 5,
+    text: 'Excellently packed and moved by Vinayak Relocation Packers and Movers, Indore to Secunderabad. Good and prompt communication and support by WhatsApp done by Vinayak, Indore. I wish them best of luck in future.',
+  },
+  {
+    name: 'Jitendra Sisodiya',
+    meta: 'Google review · 1 month ago',
+    rating: 5,
+    text: 'Thank you for providing experienced staff and ensuring that all our household belongings were unloaded safely. We appreciate your care and support.',
+  },
+  {
+    name: 'Swastik Mishra',
+    meta: 'Local Guide · Google review · 4 months ago',
+    rating: 3,
+    text: 'I recently booked Vinayak Packers and Movers for relocation from Indore to Bhubaneswar. Their pricing was reasonable and they delivered exactly on time. Unfortunately, the handling of some items needed improvement; a bike mirror went missing and the refrigerator wheel broke during transit.',
   },
 ];
 
